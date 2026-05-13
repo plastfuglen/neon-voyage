@@ -1,5 +1,5 @@
-import NeonVoyage from './NeonVoyage.jsx'
+import ChessApp from './chess/ChessApp.jsx'
 
 export default function App() {
-  return <NeonVoyage />
+  return <ChessApp />
 }
